@@ -1,0 +1,42 @@
+{
+  "name": "commit-digest",
+  "version": "0.1.0",
+  "description": "Turn git history into maintainable release and weekly digest notes.",
+  "type": "module",
+  "bin": {
+    "commit-digest": "./bin/commit-digest.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "cli",
+    "git",
+    "release-notes",
+    "changelog",
+    "maintainer-tools",
+    "open-source"
+  ],
+  "author": "chunjiegame-cpu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chunjiegame-cpu/commit-digest.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chunjiegame-cpu/commit-digest/issues"
+  },
+  "homepage": "https://github.com/chunjiegame-cpu/commit-digest#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
